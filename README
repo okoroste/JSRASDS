@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Journal of Student Research in Applied Statistics and Data Science</title>
+
+  <style>
+    :root {
+      --navy: #102b3d;
+      --gold: #b79a5b;
+      --ink: #26343d;
+      --muted: #59666d;
+      --paper: #fffdfa;
+      --background: #f2f0e9;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--ink);
+      font: 16px/1.72 Georgia, "Times New Roman", serif;
+    }
+
+    .hero {
+      position: relative;
+      overflow: hidden;
+      padding: 42px 24px 40px;
+      border-top: 8px solid var(--navy);
+      background: var(--paper);
+      box-shadow: 0 8px 28px rgba(16, 43, 61, 0.07);
+    }
+
+    .hero::after {
+      position: absolute;
+      top: -200px;
+      right: -160px;
+      width: 320px;
+      height: 320px;
+      border: 1px solid rgba(183, 154, 91, 0.35);
+      border-radius: 50%;
+      box-shadow:
+        0 0 0 22px rgba(183, 154, 91, 0.05),
+        0 0 0 46px rgba(183, 154, 91, 0.04);
+      content: "";
+      pointer-events: none;
+    }
+
+    .brand {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      align-items: center;
+      gap: 34px;
+      max-width: 1080px;
+      margin: 0 auto;
+    }
+
+    .logo {
+      flex: 0 0 230px;
+      width: 230px;
+      height: 205px;
+      object-fit: contain;
+    }
+
+    .brand-copy {
+      padding: 7px 0 7px 28px;
+      border-left: 2px solid var(--gold);
+    }
+
+    .eyebrow {
+      margin: 0 0 9px;
+      color: #806b40;
+      font: 600 0.78rem/1.4 Arial, sans-serif;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0;
+      color: var(--navy);
+      font-size: clamp(2rem, 4.2vw, 3.45rem);
+      font-weight: 500;
+      line-height: 1.12;
+    }
+
+    .rule {
+      width: 74px;
+      height: 3px;
+      margin-top: 22px;
+      background: var(--gold);
+    }
+
+    main {
+      max-width: 900px;
+      margin: 40px auto 62px;
+      padding: 0 24px;
+    }
+
+    .intro {
+      color: #374852;
+      font-size: 1.12rem;
+    }
+
+    h2 {
+      margin: 36px 0 10px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid #d9d2c1;
+      color: var(--navy);
+      font-size: 1.48rem;
+      font-weight: 500;
+    }
+
+    p {
+      margin: 12px 0;
+    }
+
+    ul {
+      margin: 10px 0 16px;
+      padding-left: 1.4rem;
+    }
+
+    li {
+      padding: 2px 0;
+    }
+
+    ul ul {
+      margin: 4px 0;
+    }
+
+    hr {
+      margin: 34px 0 22px;
+      border: 0;
+      border-top: 1px solid #d9d2c1;
+    }
+
+    @media (max-width: 650px) {
+      .hero {
+        padding: 28px 20px;
+      }
+
+      .brand {
+        gap: 16px;
+      }
+
+      .logo {
+        flex-basis: 115px;
+        width: 115px;
+        height: 130px;
+      }
+
+      .brand-copy {
+        padding-left: 16px;
+      }
+
+      h1 {
+        font-size: clamp(1.6rem, 6vw, 2.3rem);
+      }
+
+      .eyebrow {
+        font-size: 0.66rem;
+        letter-spacing: 0.14em;
+      }
+
+      main {
+        margin-top: 28px;
+        padding: 0 20px;
+      }
+
+      .intro {
+        font-size: 1.04rem;
+      }
+    }
+
+    @media (max-width: 420px) {
+      .brand {
+        align-items: flex-start;
+        gap: 10px;
+      }
+
+      .logo {
+        flex-basis: 88px;
+        width: 88px;
+        height: 105px;
+      }
+
+      .brand-copy {
+        padding-left: 12px;
+      }
+
+      h1 {
+        font-size: 1.55rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header class="hero">
+    <div class="brand">
+      <img
+        class="logo"
+        src="logo.jpg"
+        alt="Open book with rising bars, the journal's emblem"
+      >
+
+      <div class="brand-copy">
+        <p class="eyebrow">A scholarly journal for emerging researchers</p>
+        <h1>Journal of Student Research in Applied Statistics and Data Science</h1>
+        <div class="rule" aria-hidden="true"></div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <p class="intro">
+      Welcome to the <strong>Journal of Student Research in Applied Statistics
+      and Data Science</strong> — an academic platform dedicated to showcasing
+      rigorous, original research by undergraduate and master’s students, as
+      well as exceptional high school students, in statistics, mathematics,
+      machine learning, biostatistics, probability, and quantitative modeling.
+    </p>
+
+    <h2>About the Journal</h2>
+    <p>
+      The Journal of Student Research in Applied Statistics and Data Science
+      publishes high-quality student work that demonstrates genuine scientific
+      inquiry and technical depth. Each contribution is typically produced
+      through independent or mentored research programs that emphasize:
+    </p>
+    <ul>
+      <li>Mathematical and statistical rigor</li>
+      <li>Reproducible methodologies</li>
+      <li>Clarity of interpretation</li>
+      <li>Relevance to the broader scientific community</li>
+    </ul>
+    <p>
+      The journal welcomes student researchers at the high school, undergraduate,
+      and master’s levels, and provides a professional venue for rigorous
+      early-career research dissemination.
+    </p>
+
+    <h2>Scope</h2>
+    <p>
+      The journal accepts research across a wide range of quantitative
+      disciplines, including but not limited to:
+    </p>
+    <ul>
+      <li><strong>Statistics and Biostatistics</strong></li>
+      <li><strong>Probability and Stochastic Processes</strong></li>
+      <li><strong>Machine Learning and Data Science</strong></li>
+      <li><strong>Mathematical Modeling</strong></li>
+      <li><strong>Epidemiology</strong></li>
+      <li><strong>Operations Research</strong></li>
+      <li><strong>Computational Methods</strong></li>
+    </ul>
+    <p>
+      Interdisciplinary work with strong quantitative foundations is also welcomed.
+    </p>
+
+    <h2>Submission Guidelines</h2>
+    <ul>
+      <li>Manuscripts should be written in clear, formal academic English.</li>
+      <li>
+        All submissions must include:
+        <ul>
+          <li>Title and author information</li>
+          <li>Abstract (150–300 words)</li>
+          <li>Introduction and background</li>
+          <li>Methods and technical framework</li>
+          <li>Results with tables and figures as appropriate</li>
+          <li>Discussion and conclusions</li>
+          <li>References formatted consistently</li>
+        </ul>
+      </li>
+      <li>
+        Submissions must represent original work by undergraduate students,
+        master’s students, or exceptional high school students.
+      </li>
+      <li>Mentors may be acknowledged but cannot be listed as co-authors.</li>
+    </ul>
+
+    <h2>Review Process</h2>
+    <p>
+      All manuscripts undergo editorial screening followed by formal peer review.
+      Review focuses on:
+    </p>
+    <ul>
+      <li>Technical correctness</li>
+      <li>Rigor and reproducibility</li>
+      <li>Clarity of exposition</li>
+      <li>Contribution to the field</li>
+    </ul>
+    <p>Revisions may be requested before final acceptance.</p>
+
+    <h2>Publication Format</h2>
+    <p>
+      Accepted papers are published online as part of the journal’s regular
+      issues. Each article receives:
+    </p>
+    <ul>
+      <li>A DOI or stable URL</li>
+      <li>A formal citation format</li>
+      <li>Professional typesetting</li>
+    </ul>
+
+    <h2>Contact</h2>
+    <p>https://github.com/okoroste/JSRASDS/tree/main
+      For inquiries about submissions, editorial policies, or partnershiphttps://github.com/okoroste/JSRASDS/tree/main
+      opportunities, please contact the editorial team.
+    </p>
+
+    <hr>
+
+    <p>
+      Thank you for your interest in the Journal of Student Research in Applied
+      Statistics and Data Science. We are proud to support the next generation
+      of quantitative scientists.
+    </p>
+  </main>
+</body>
+</html>
