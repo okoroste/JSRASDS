@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="The Journal of Student Research in Applied Statistics and Data Science showcases rigorous quantitative research by undergraduate, master's, and exceptional high school students.">
   <title>Journal of Student Research in Applied Statistics and Data Science</title>
-
   <style>
     :root {
       --navy: #102b3d;
@@ -13,11 +13,10 @@
       --muted: #59666d;
       --paper: #fffdfa;
       --background: #f2f0e9;
+      --line: #d9d2c1;
     }
 
-    * {
-      box-sizing: border-box;
-    }
+    * { box-sizing: border-box; }
 
     body {
       margin: 0;
@@ -32,7 +31,7 @@
       padding: 42px 24px 40px;
       border-top: 8px solid var(--navy);
       background: var(--paper);
-      box-shadow: 0 8px 28px rgba(16, 43, 61, 0.07);
+      box-shadow: 0 8px 28px rgba(16, 43, 61, .07);
     }
 
     .hero::after {
@@ -41,11 +40,10 @@
       right: -160px;
       width: 320px;
       height: 320px;
-      border: 1px solid rgba(183, 154, 91, 0.35);
+      border: 1px solid rgba(183, 154, 91, .35);
       border-radius: 50%;
-      box-shadow:
-        0 0 0 22px rgba(183, 154, 91, 0.05),
-        0 0 0 46px rgba(183, 154, 91, 0.04);
+      box-shadow: 0 0 0 22px rgba(183, 154, 91, .05),
+                  0 0 0 46px rgba(183, 154, 91, .04);
       content: "";
       pointer-events: none;
     }
@@ -75,8 +73,8 @@
     .eyebrow {
       margin: 0 0 9px;
       color: #806b40;
-      font: 600 0.78rem/1.4 Arial, sans-serif;
-      letter-spacing: 0.2em;
+      font: 600 .78rem/1.4 Arial, sans-serif;
+      letter-spacing: .2em;
       text-transform: uppercase;
     }
 
@@ -95,8 +93,33 @@
       background: var(--gold);
     }
 
+    .site-nav { background: var(--navy); }
+
+    .site-nav ul {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px 26px;
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 12px 20px;
+      list-style: none;
+    }
+
+    .site-nav a {
+      color: #fffdfa;
+      font: 600 .86rem/1.5 Arial, sans-serif;
+      text-decoration: none;
+    }
+
+    .site-nav a:hover,
+    .site-nav a:focus {
+      color: #e6ce91;
+      text-decoration: underline;
+    }
+
     main {
-      max-width: 900px;
+      max-width: 960px;
       margin: 40px auto 62px;
       padding: 0 24px;
     }
@@ -109,43 +132,67 @@
     h2 {
       margin: 36px 0 10px;
       padding-bottom: 8px;
-      border-bottom: 1px solid #d9d2c1;
+      border-bottom: 1px solid var(--line);
       color: var(--navy);
       font-size: 1.48rem;
       font-weight: 500;
     }
 
-    p {
-      margin: 12px 0;
-    }
+    p { margin: 12px 0; }
 
     ul {
       margin: 10px 0 16px;
       padding-left: 1.4rem;
     }
 
-    li {
-      padding: 2px 0;
+    li { padding: 2px 0; }
+
+    .issue-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+      margin-top: 18px;
     }
 
-    ul ul {
-      margin: 4px 0;
+    .issue-card {
+      padding: 22px 24px;
+      border: 1px solid var(--line);
+      border-top: 3px solid var(--gold);
+      border-radius: 4px;
+      background: var(--paper);
     }
+
+    .issue-card h3 {
+      margin: 0 0 8px;
+      color: var(--navy);
+      font-size: 1.18rem;
+      font-weight: 500;
+    }
+
+    .issue-card p {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    .editor {
+      margin-top: 18px;
+      padding: 22px 24px;
+      border-left: 3px solid var(--gold);
+      background: var(--paper);
+    }
+
+    .editor strong { color: var(--navy); }
+    a { color: #174e6a; }
 
     hr {
       margin: 34px 0 22px;
       border: 0;
-      border-top: 1px solid #d9d2c1;
+      border-top: 1px solid var(--line);
     }
 
     @media (max-width: 650px) {
-      .hero {
-        padding: 28px 20px;
-      }
-
-      .brand {
-        gap: 16px;
-      }
+      .hero { padding: 28px 20px; }
+      .brand { gap: 16px; }
 
       .logo {
         flex-basis: 115px;
@@ -153,17 +200,12 @@
         height: 130px;
       }
 
-      .brand-copy {
-        padding-left: 16px;
-      }
-
-      h1 {
-        font-size: clamp(1.6rem, 6vw, 2.3rem);
-      }
+      .brand-copy { padding-left: 16px; }
+      h1 { font-size: clamp(1.6rem, 6vw, 2.3rem); }
 
       .eyebrow {
-        font-size: 0.66rem;
-        letter-spacing: 0.14em;
+        font-size: .66rem;
+        letter-spacing: .14em;
       }
 
       main {
@@ -171,9 +213,8 @@
         padding: 0 20px;
       }
 
-      .intro {
-        font-size: 1.04rem;
-      }
+      .intro { font-size: 1.04rem; }
+      .issue-grid { grid-template-columns: 1fr; }
     }
 
     @media (max-width: 420px) {
@@ -188,13 +229,8 @@
         height: 105px;
       }
 
-      .brand-copy {
-        padding-left: 12px;
-      }
-
-      h1 {
-        font-size: 1.55rem;
-      }
+      .brand-copy { padding-left: 12px; }
+      h1 { font-size: 1.55rem; }
     }
   </style>
 </head>
@@ -207,7 +243,6 @@
         src="JSRASDS_logo.png"
         alt="Open book with rising bars, the journal's emblem"
       >
-
       <div class="brand-copy">
         <p class="eyebrow">A scholarly journal for emerging researchers</p>
         <h1>Journal of Student Research in Applied Statistics and Data Science</h1>
@@ -216,110 +251,150 @@
     </div>
   </header>
 
+  <nav class="site-nav" aria-label="Main navigation">
+    <ul>
+      <li><a href="#current-issue">Current Issue</a></li>
+      <li><a href="#archives">Archives</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#scope">Scope</a></li>
+      <li><a href="#submissions">Submissions</a></li>
+      <li><a href="#editorial-board">Editorial Board</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
   <main>
     <p class="intro">
-      Welcome to the <strong>Journal of Student Research in Applied Statistics
-      and Data Science</strong> — an academic platform dedicated to showcasing
-      rigorous, original research by undergraduate and master’s students, as
-      well as exceptional high school students, in statistics, mathematics,
-      machine learning, biostatistics, probability, and quantitative modeling.
+      Welcome to the <strong>Journal of Student Research in Applied Statistics and Data Science</strong>,
+      an academic platform dedicated to showcasing rigorous, original research by undergraduate and
+      master’s students, as well as exceptional high school students, in statistics, machine learning,
+      biostatistics, probability, and quantitative modeling.
     </p>
 
-    <h2>About the Journal</h2>
-    <p>
-      The Journal of Student Research in Applied Statistics and Data Science
-      publishes high-quality student work that demonstrates genuine scientific
-      inquiry and technical depth. Each contribution is typically produced
-      through independent or mentored research programs that emphasize:
-    </p>
-    <ul>
-      <li>Mathematical and statistical rigor</li>
-      <li>Reproducible methodologies</li>
-      <li>Clarity of interpretation</li>
-      <li>Relevance to the broader scientific community</li>
-    </ul>
-    <p>
-      The journal welcomes student researchers at the high school, undergraduate,
-      and master’s levels, and provides a professional venue for rigorous
-      early-career research dissemination.
-    </p>
+    <section id="current-issue">
+      <h2>Current Issue</h2>
+      <div class="issue-card">
+        <h3>Coming soon</h3>
+        <p>The journal’s first issue is in preparation. Articles will appear here when the issue is published.</p>
+      </div>
+    </section>
 
-    <h2>Scope</h2>
-    <p>
-      The journal accepts research across a wide range of quantitative
-      disciplines, including but not limited to:
-    </p>
-    <ul>
-      <li><strong>Statistics and Biostatistics</strong></li>
-      <li><strong>Probability and Stochastic Processes</strong></li>
-      <li><strong>Machine Learning and Data Science</strong></li>
-      <li><strong>Mathematical Modeling</strong></li>
-      <li><strong>Epidemiology</strong></li>
-      <li><strong>Operations Research</strong></li>
-      <li><strong>Computational Methods</strong></li>
-    </ul>
-    <p>
-      Interdisciplinary work with strong quantitative foundations is also welcomed.
-    </p>
+    <section id="archives">
+      <h2>Archives</h2>
+      <div class="issue-card">
+        <h3>Issues archive</h3>
+        <p>Past issues will be listed here as they become available.</p>
+      </div>
+    </section>
 
-    <h2>Submission Guidelines</h2>
-    <ul>
-      <li>Manuscripts should be written in clear, formal academic English.</li>
-      <li>
-        All submissions must include:
-        <ul>
-          <li>Title and author information</li>
-          <li>Abstract (150–300 words)</li>
-          <li>Introduction and background</li>
-          <li>Methods and technical framework</li>
-          <li>Results with tables and figures as appropriate</li>
-          <li>Discussion and conclusions</li>
-          <li>References formatted consistently</li>
-        </ul>
-      </li>
-      <li>
-        Submissions must represent original work by undergraduate students,
-        master’s students, or exceptional high school students.
-      </li>
-      <li>Mentors may be acknowledged but cannot be listed as co-authors.</li>
-    </ul>
+    <section id="about">
+      <h2>About the Journal</h2>
+      <p>
+        The Journal of Student Research in Applied Statistics and Data Science publishes high-quality
+        student work that demonstrates genuine scientific inquiry and technical depth. Each contribution
+        is typically produced through independent or mentored research programs that emphasize:
+      </p>
+      <ul>
+        <li>Mathematical and statistical rigor</li>
+        <li>Reproducible methodologies</li>
+        <li>Clarity of interpretation</li>
+        <li>Relevance to the broader scientific community</li>
+      </ul>
+      <p>
+        The journal welcomes student researchers at the high school, undergraduate, and master’s levels,
+        and provides a professional venue for rigorous early-career research dissemination.
+      </p>
+    </section>
 
-    <h2>Review Process</h2>
-    <p>
-      All manuscripts undergo editorial screening followed by formal peer review.
-      Review focuses on:
-    </p>
-    <ul>
-      <li>Technical correctness</li>
-      <li>Rigor and reproducibility</li>
-      <li>Clarity of exposition</li>
-      <li>Contribution to the field</li>
-    </ul>
-    <p>Revisions may be requested before final acceptance.</p>
+    <section id="scope">
+      <h2>Scope</h2>
+      <p>The journal welcomes rigorous quantitative research in any discipline. Relevant methods include:</p>
+      <ul>
+        <li><strong>Statistical theory and applied statistics</strong></li>
+        <li><strong>Probability and stochastic modeling</strong></li>
+        <li><strong>Machine learning</strong></li>
+      </ul>
+    </section>
 
-    <h2>Publication Format</h2>
-    <p>
-      Accepted papers are published online as part of the journal’s regular
-      issues. Each article receives:
-    </p>
-    <ul>
-      <li>A DOI or stable URL</li>
-      <li>A formal citation format</li>
-      <li>Professional typesetting</li>
-    </ul>
+    <section id="submissions">
+      <h2>Submission Guidelines</h2>
+      <ul>
+        <li>Manuscripts should be written in clear, formal academic English.</li>
+        <li>
+          All submissions must include:
+          <ul>
+            <li>Title and author information</li>
+            <li>Abstract (150–300 words)</li>
+            <li>Introduction and background</li>
+            <li>Methods and technical framework</li>
+            <li>Results with tables and figures as appropriate</li>
+            <li>Discussion and conclusions</li>
+            <li>References formatted consistently</li>
+          </ul>
+        </li>
+        <li>Submissions must represent original work by undergraduate students, master’s students, or exceptional high school students.</li>
+        <li>Mentors may be acknowledged but cannot be listed as co-authors.</li>
+      </ul>
+    </section>
 
-    <h2>Contact</h2>
-    <p>https://github.com/okoroste/JSRASDS/tree/main
-      For inquiries about submissions, editorial policies, or partnershiphttps://github.com/okoroste/JSRASDS/tree/main
-      opportunities, please contact the editorial team.
-    </p>
+    <section id="review-process">
+      <h2>Review Process</h2>
+      <p>
+        All manuscripts undergo editorial screening, followed by formal peer review by student reviewers
+        and volunteer faculty reviewers. To support this collaborative review model, students who submit
+        a manuscript for publication should expect to review a manuscript themselves.
+      </p>
+      <p>Review focuses on:</p>
+      <ul>
+        <li>Technical correctness</li>
+        <li>Rigor and reproducibility</li>
+        <li>Clarity of exposition</li>
+        <li>Contribution to the field</li>
+      </ul>
+      <p>Revisions may be requested before final acceptance.</p>
+    </section>
+
+    <section id="publication-format">
+      <h2>Publication Format</h2>
+      <p>
+        Accepted papers are published online as part of the journal’s regular issues. Authors are responsible
+        for preparing manuscripts according to the journal’s formatting requirements. Each published article receives:
+      </p>
+      <ul>
+        <li>A DOI or stable URL</li>
+        <li>A formal citation format</li>
+        <li>Publication in the journal’s standard layout</li>
+      </ul>
+    </section>
+
+    <section id="editorial-board">
+      <h2>Editorial Board</h2>
+      <div class="editor">
+        <p><strong>Editor-in-Chief</strong><br><strong>Dr. Olga Korosteleva</strong></p>
+        <p>
+          Professor of Statistics<br>
+          Department of Mathematics and Statistics<br>
+          California State University, Long Beach
+        </p>
+        <p>
+          Dr. Korosteleva holds a Ph.D. in Statistics from Purdue University. Her research interests include
+          stochastic processes, epidemiological models, nonparametric statistics, and clinical trials.
+        </p>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>
+        For inquiries or manuscript submissions, please contact Dr. Olga Korosteleva at
+        <a href="mailto:Olga.Korosteleva@csulb.edu">Olga.Korosteleva@csulb.edu</a>.
+      </p>
+    </section>
 
     <hr>
-
     <p>
-      Thank you for your interest in the Journal of Student Research in Applied
-      Statistics and Data Science. We are proud to support the next generation
-      of quantitative scientists.
+      Thank you for your interest in the Journal of Student Research in Applied Statistics and Data Science.
+      We are proud to support the next generation of quantitative scientists.
     </p>
   </main>
 </body>
